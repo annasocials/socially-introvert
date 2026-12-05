@@ -180,7 +180,7 @@ main.w{padding-top:64px;padding-bottom:0}
 .tr-row{display:flex;gap:18px;align-items:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 8px 14px;-webkit-overflow-scrolling:touch}
 .tr-card{flex:0 0 min(78vw,285px);scroll-snap-align:start;position:relative;height:var(--tr-h);transition:height .45s cubic-bezier(.2,.8,.2,1)}
 .tr-section{--tr-h:340px;--tr-drop:150px}
-@media(min-width:1181px){.tr-row{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;padding:6px 8px 0}.tr-card{flex:none}.tr-front{padding:18px}.tr-name{font-size:1.2rem}.tr-quote{font-size:1rem}}
+@media(min-width:1181px){.tr-row{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible;padding:6px 8px 0}.tr-card{flex:none}.tr-front{padding:18px}.tr-name{font-size:1.2rem}.tr-quote{font-size:1rem}}
 .tr-card.is-open{height:calc(var(--tr-h) + var(--tr-drop))}
 .tr-back{position:absolute;top:0;left:0;width:100%;height:var(--tr-h);border-radius:20px;overflow:hidden;background:#161314;border:var(--bd);z-index:1}
 .tr-back a{display:block;height:var(--tr-drop);overflow:hidden;cursor:zoom-in}
@@ -325,6 +325,14 @@ main.w{padding-top:64px;padding-bottom:0}
       <div class="tr-front" role="button" tabindex="0" aria-expanded="false" aria-label="@itsbrandedbylove: show the original message">
         <div class="tr-who"><p class="tr-name tr-name--handle">@itsbrandedbylove</p><p class="tr-role">Threads DM</p></div>
         <p class="tr-quote">&ldquo;I&rsquo;m so lucky to have connected with you&hellip; I loveee the branding for the audit page.&rdquo;</p>
+        <span class="tr-hint" aria-hidden="true"></span>
+      </div>
+    </div>
+    <div class="tr-card" data-tr>
+      <div class="tr-back"><a href="tr-brandedbylove-2.jpg" target="_blank" rel="noopener" tabindex="-1" title="Open the full screenshot"><img class="tr-img" src="tr-brandedbylove-2.jpg" alt="Threads direct message: Working with you was amazing and I love how you paid so much attention to detail to my account, I am so excited to put the changes in place to see how well I grow, thank you Anna" width="846" height="480" loading="lazy"></a></div>
+      <div class="tr-front" role="button" tabindex="0" aria-expanded="false" aria-label="@itsbrandedbylove on working together: show the original message">
+        <div class="tr-who"><p class="tr-name tr-name--handle">@itsbrandedbylove</p><p class="tr-role">Threads DM</p></div>
+        <p class="tr-quote">&ldquo;Working with you was amazing&hellip; you paid so much attention to detail to my account.&rdquo;</p>
         <span class="tr-hint" aria-hidden="true"></span>
       </div>
     </div>

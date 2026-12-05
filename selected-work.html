@@ -548,6 +548,15 @@
     .preview-row{ gap:30px; }
   }
 </style>
+<style id="mobile-head-fix">
+  .concept-head > div{ min-width:0; max-width:100%; }
+  .concept-title{ overflow-wrap:anywhere; }
+  .concept-eyebrow{ max-width:100%; }
+  @media (max-width:600px){
+    .concept-head{ flex-direction:column; align-items:flex-start; gap:10px; }
+    .concept-list .concept-title{ font-size:clamp(1.5rem,7.5vw,2.2rem) !important; }
+  }
+</style>
 </head>
 <body>
 <header class="site-header" id="site-header">
