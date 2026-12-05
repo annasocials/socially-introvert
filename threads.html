@@ -180,11 +180,11 @@ main.w{padding-top:64px;padding-bottom:0}
 .tr-row{display:flex;gap:18px;align-items:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 8px 14px;-webkit-overflow-scrolling:touch}
 .tr-card{flex:0 0 min(78vw,285px);scroll-snap-align:start;position:relative;height:var(--tr-h);transition:height .45s cubic-bezier(.2,.8,.2,1)}
 .tr-section{--tr-h:340px;--tr-drop:150px}
-@media(min-width:1181px){.tr-row{display:grid;grid-template-columns:repeat(5,1fr);overflow:visible;padding:6px 8px 0}.tr-card{flex:none}.tr-front{padding:18px}.tr-name{font-size:1.2rem}.tr-quote{font-size:1rem}}
+@media(min-width:1181px){.tr-row{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;padding:6px 8px 0}.tr-card{flex:none}.tr-front{padding:18px}.tr-name{font-size:1.2rem}.tr-quote{font-size:1rem}}
 .tr-card.is-open{height:calc(var(--tr-h) + var(--tr-drop))}
 .tr-back{position:absolute;top:0;left:0;width:100%;height:var(--tr-h);border-radius:20px;overflow:hidden;background:#161314;border:var(--bd);z-index:1}
 .tr-back a{display:block;height:var(--tr-drop);overflow:hidden;cursor:zoom-in}
-.tr-img{display:block;width:100%;height:auto}.tr-img--low{margin-top:-49%}
+.tr-img{display:block;width:100%;height:auto}.tr-img--low{margin-top:-49%}.tr-img--love{margin-top:-72%}
 .tr-front{position:absolute;top:0;left:0;width:100%;height:var(--tr-h);z-index:2;display:flex;flex-direction:column;justify-content:space-between;gap:12px;padding:22px;background:var(--paper);border:var(--bd);border-radius:20px;box-shadow:5px 5px 0 var(--ink);cursor:pointer;transition:transform .45s cubic-bezier(.2,.8,.2,1);outline:none}
 .tr-card:nth-child(5n+1) .tr-front{background:var(--paper)}.tr-card:nth-child(5n+2) .tr-front{background:var(--pink)}.tr-card:nth-child(5n+3) .tr-front{background:var(--cream)}.tr-card:nth-child(5n+4) .tr-front{background:var(--sage-l)}.tr-card:nth-child(5n+5) .tr-front{background:var(--pink-d)}
 .tr-card.is-open .tr-front{transform:translateY(var(--tr-drop))}
@@ -317,6 +317,14 @@ main.w{padding-top:64px;padding-bottom:0}
       <div class="tr-front" role="button" tabindex="0" aria-expanded="false" aria-label="Anonymous self-publisher: show the original message">
         <div class="tr-who"><p class="tr-name">Anonymous self-publisher</p><p class="tr-role">Threads comment</p></div>
         <p class="tr-quote">&ldquo;I&rsquo;ve been applying what you share to my Pinterest and it&rsquo;s already showing in my analytics.&rdquo;</p>
+        <span class="tr-hint" aria-hidden="true"></span>
+      </div>
+    </div>
+    <div class="tr-card" data-tr>
+      <div class="tr-back"><a href="tr-brandedbylove.png" target="_blank" rel="noopener" tabindex="-1" title="Open the full screenshot"><img class="tr-img tr-img--love" src="tr-brandedbylove.png" alt="Threads direct message from itsbrandedbylove: I&rsquo;m so lucky to have connected with you, thank you Anna, and I love the branding for the audit page" width="435" height="492" loading="lazy"></a></div>
+      <div class="tr-front" role="button" tabindex="0" aria-expanded="false" aria-label="@itsbrandedbylove: show the original message">
+        <div class="tr-who"><p class="tr-name tr-name--handle">@itsbrandedbylove</p><p class="tr-role">Threads DM</p></div>
+        <p class="tr-quote">&ldquo;I&rsquo;m so lucky to have connected with you&hellip; I loveee the branding for the audit page.&rdquo;</p>
         <span class="tr-hint" aria-hidden="true"></span>
       </div>
     </div>
