@@ -57,6 +57,8 @@ nav a.l:hover{background:var(--pink);border-color:var(--ink)}
 .hero{padding:72px 0 56px}
 .hero .w{display:flex;flex-direction:column;align-items:center;text-align:center;gap:22px}
 .hero .eyebrow{align-self:center}
+.hero .me{width:160px;height:160px;object-fit:cover;border:var(--bd);border-radius:50%;box-shadow:var(--sh);transform:rotate(-3deg);background:var(--paper);margin-bottom:-6px}
+@media(max-width:600px){.hero .me{width:128px;height:128px}}
 .hero-title{font-size:clamp(44px,8vw,104px);line-height:.98;max-width:14ch;font-weight:900}
 .hero-lede{max-width:34em}
 .hero-sub{font-size:19px;color:var(--soft);max-width:58ch;line-height:1.6}
@@ -156,6 +158,7 @@ footer .logo img{height:72px;width:auto;display:block}
 <main>
   <section class="hero">
     <div class="w">
+      <img class="me" src="me.png" alt="Anna, founder of Socially Introverts" width="160" height="160">
       <p class="eyebrow">Hi, I&rsquo;m Anna.</p>
       <h1 class="hero-title">I don&rsquo;t just make content. I build the campaign world your product can sell from.</h1>
       <p class="italic hero-lede">Product marketing and campaign strategy for boutique F&amp;B, home-based food &amp; drink, and modern lifestyle brands.</p>
