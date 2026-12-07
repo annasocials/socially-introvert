@@ -44,6 +44,8 @@
   .desk-btn:focus-visible{ outline:2px dashed var(--maroon,#5d0f11); outline-offset:3px; }
   @media (max-width:860px){ .desk{ height:520px; } .desk-item{ width:var(--wm); } .desk-label{ font-size:1.6rem; right:14px; } }
   @media (prefers-reduced-motion:reduce){ .desk.wobble .desk-item:not(.is-dragging) img{ animation:none; } }
+.proof-banner{ display:grid; grid-template-columns:1fr 1.4fr; gap:12px; margin:22px 0 34px; }
+@media (max-width:560px){ .proof-banner{ grid-template-columns:1fr; } }
 </style>
 <style id="case-card-style">
   .concept-card--feature{ background:rgba(240,195,203,0.28); border:1.5px solid rgba(93,15,17,0.45); margin:0 0 52px; scroll-margin-top:90px; }
@@ -582,47 +584,9 @@
     <p class="work-tags">Product marketing &middot; Campaigns &middot; Content &middot; Discovery</p>
     <p class="work-note">Every project follows the same path: find what&rsquo;s being overlooked, build the world around the product, then connect it to where people buy.</p>
 
-    <div class="preview-section">
-      <p class="preview-title">A peek at how I think about this</p>
-      <p class="preview-sub">A quick look at how one product can build a whole content world: digital collages, custom journals, the works.</p>
-      <div class="preview-row">
-        <div class="preview-item">
-          <div class="preview-card">
-            <img src="series.png" alt="Threads post: Episode 1 of sharing how a product can build a content world">
-          </div>
-          <p class="preview-cap">how one product becomes a content world</p>
-        </div>
-        <div class="preview-item">
-          <div class="preview-card">
-            <img src="services.gif" alt="A services page interaction concept">
-          </div>
-          <p class="preview-cap">a little UI concept I put together</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="desk-section" id="hanging-cards">
-      <p class="preview-title">Product marketing teardowns: hanging cards</p>
-      <p class="preview-sub">A little interactive carousel of the teardowns and series below. Drag it sideways and watch the cards swing.</p>
-      <div class="hc" id="hc" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Hanging cards carousel. Drag, or use the left and right arrow keys.">
-        <div class="hc-line" aria-hidden="true"></div>
-        <div class="hc-track">
-        <div class="hc-card" style="--ar:1080 / 1310"><div class="hc-swing"><div class="hc-face"><div class="hc-media"><img src="hang-moonveil.jpg" alt="moonveilelysium Instagram profile concept with gratitude journal content" draggable="false" loading="lazy"><div class="hc-shade"></div><div class="hc-cap"><strong>moonveilelysium</strong><span>Digital wellness teardown</span></div></div></div></div></div>
-        <div class="hc-card" style="--ar:1080 / 1310"><div class="hc-swing"><div class="hc-face"><div class="hc-media"><img src="hang-badmeow.jpg" alt="badmeow.co Instagram profile concept with cat mascot and apparel content" draggable="false" loading="lazy"><div class="hc-shade"></div><div class="hc-cap"><strong>badmeow.co</strong><span>Apparel teardown</span></div></div></div></div></div>
-        <div class="hc-card" style="--ar:1080 / 1310"><div class="hc-swing"><div class="hc-face"><div class="hc-media"><img src="hang-glossy.jpg" alt="Glossy and Glam Instagram profile concept with luxury accessory content" draggable="false" loading="lazy"><div class="hc-shade"></div><div class="hc-cap"><strong>Glossy &amp; Glam</strong><span>Luxury accessories teardown</span></div></div></div></div></div>
-        <div class="hc-card" style="--ar:720 / 900"><div class="hc-swing"><div class="hc-face"><div class="hc-media"><video muted loop playsinline preload="metadata" poster="concept-example-poster.jpg" aria-label="pupsandsuchtreats concept content video"><source src="concept-example.mp4" type="video/mp4"></video><div class="hc-shade"></div><div class="hc-cap"><strong>pupsandsuchtreats</strong><span>Pet products teardown</span></div></div></div></div></div>
-        <div class="hc-card" style="--ar:475 / 523"><div class="hc-swing"><div class="hc-face"><div class="hc-media"><img src="hang-threads-ep1.jpg" alt="Threads post: Episode 1 of sharing how a product can build a content world" draggable="false" loading="lazy"><div class="hc-shade"></div><div class="hc-cap"><strong>Episode 1</strong><span>How one product builds a content world</span></div></div></div></div></div>
-        <div class="hc-card" style="--ar:722 / 1002"><div class="hc-swing"><div class="hc-face"><div class="hc-media"><img src="hang-pinterest-stats.jpg" alt="Threads posts from the Your Pinterest Sister series with view counts" draggable="false" loading="lazy"><div class="hc-shade"></div><div class="hc-cap"><strong>Your Pinterest Sister</strong><span>Threads series posts</span></div></div></div></div></div>
-        <div class="hc-card" style="--ar:612 / 760"><div class="hc-swing"><div class="hc-face"><div class="hc-media"><img src="hang-matcha.jpg" alt="A hand holding a cup of matcha latte from above" draggable="false" loading="lazy"><div class="hc-shade"></div><div class="hc-cap"><strong>Matcha morning</strong><span>A slow, cosy mood</span></div></div></div></div></div>
-        </div>
-      </div>
-      <div class="hc-bar">
-        <p class="hc-note">drag, swipe or use the arrow keys</p>
-        <div class="hc-controls">
-          <button type="button" class="desk-btn" id="hc-prev" aria-label="Previous cards">&larr; Prev</button>
-          <button type="button" class="desk-btn" id="hc-next" aria-label="Next cards">Next &rarr;</button>
-        </div>
-      </div>
+    <div class="proof-banner" aria-label="Results at a glance">
+      <div class="sw-stat"><span class="sw-num">485</span><span class="sw-lab">sales in 3 months</span></div>
+      <div class="sw-stat"><span class="sw-num">17 &rarr; 16,000+</span><span class="sw-lab">monthly Pinterest views in 21 days</span></div>
     </div>
 
     <article class="concept-card concept-card--feature" id="launch-edit">
@@ -675,11 +639,83 @@
           <p class="concept-text">These posts brought in 3 inquiries.</p>
         </div>
         <div class="case-cta">
-          <a class="case-btn" href="hello.html">&rarr; Plan your launch with me</a>
-          <span class="case-cta-note">Launch Campaign Edit &middot; $597 (or $797 Extended)</span>
+          <span class="case-cta-note">Want me to map your next product launch?</span>
+          <a class="case-btn" href="welcome-launch-campaign-edit.html">Book the $897 Launch Campaign Edit &rarr;</a>
         </div>
       </div>
     </article>
+
+    <article class="concept-card concept-card--feature" id="bakery-shop-editions">
+      <div class="concept-head">
+        <div>
+          <span class="concept-eyebrow">If I Were Marketing &middot; F&amp;B edition</span>
+          <p class="concept-title">Bakery Shop Editions</p>
+        </div>
+      </div>
+      <div class="case-chips">
+        <span>Threads Signature Series</span><span>Bakery &amp; bake boxes</span><span>F&amp;B concept project</span>
+      </div>
+      <div class="concept-points">
+      <div class="le-ep" id="bakery-edition">
+        <div>
+          <span class="sw-blocklabel">Bakery Shop Editions &middot; Episode 1</span>
+          <p class="le-title">Great bakes, slow orders?</p>
+          <p class="concept-text"><strong>The question:</strong> If your bake box tastes incredible, why are you still scrambling for orders on Thursday?</p>
+          <p class="concept-text"><strong>What it tackles:</strong> Why your weekend bake box isn&rsquo;t selling out before Tuesday, and the three-part story that fixes it.</p>
+          <a class="le-link" href="https://www.threads.com/share/BAAtqC5qIS" target="_blank" rel="noopener">Read the full post on Threads &#8599;</a>
+        </div>
+        <video src="marketing-bakebox.mp4" poster="marketing-bakebox-poster.jpg" controls autoplay muted loop playsinline preload="metadata" aria-label="Bake box concept video for If I Were Marketing, Bakery Shop Editions" style="display:block; width:100%; max-width:320px; height:auto; aspect-ratio:9/16; justify-self:center;"></video>
+      </div>
+        <div class="case-cta">
+          <span class="case-cta-note">Want a whole brand world built around your product?</span>
+          <a class="case-btn" href="welcome-campaign-blueprint.html">Book the $1,297 Brand World Blueprint &rarr;</a>
+        </div>
+      </div>
+    </article>
+
+    <div class="preview-section">
+      <p class="preview-title">A peek at how I think about this</p>
+      <p class="preview-sub">A quick look at how one product can build a whole content world: digital collages, custom journals, the works.</p>
+      <div class="preview-row">
+        <div class="preview-item">
+          <div class="preview-card">
+            <img src="series.png" alt="Threads post: Episode 1 of sharing how a product can build a content world">
+          </div>
+          <p class="preview-cap">how one product becomes a content world</p>
+        </div>
+        <div class="preview-item">
+          <div class="preview-card">
+            <img src="services.gif" alt="A services page interaction concept">
+          </div>
+          <p class="preview-cap">a little UI concept I put together</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="desk-section" id="hanging-cards">
+      <p class="preview-title">Product marketing teardowns: hanging cards</p>
+      <p class="preview-sub">A little interactive carousel of the teardowns and series below. Drag it sideways and watch the cards swing.</p>
+      <div class="hc" id="hc" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Hanging cards carousel. Drag, or use the left and right arrow keys.">
+        <div class="hc-line" aria-hidden="true"></div>
+        <div class="hc-track">
+        <div class="hc-card" style="--ar:1080 / 1310"><div class="hc-swing"><div class="hc-face"><div class="hc-media"><img src="hang-moonveil.jpg" alt="moonveilelysium Instagram profile concept with gratitude journal content" draggable="false" loading="lazy"><div class="hc-shade"></div><div class="hc-cap"><strong>moonveilelysium</strong><span>Digital wellness teardown</span></div></div></div></div></div>
+        <div class="hc-card" style="--ar:1080 / 1310"><div class="hc-swing"><div class="hc-face"><div class="hc-media"><img src="hang-badmeow.jpg" alt="badmeow.co Instagram profile concept with cat mascot and apparel content" draggable="false" loading="lazy"><div class="hc-shade"></div><div class="hc-cap"><strong>badmeow.co</strong><span>Apparel teardown</span></div></div></div></div></div>
+        <div class="hc-card" style="--ar:1080 / 1310"><div class="hc-swing"><div class="hc-face"><div class="hc-media"><img src="hang-glossy.jpg" alt="Glossy and Glam Instagram profile concept with luxury accessory content" draggable="false" loading="lazy"><div class="hc-shade"></div><div class="hc-cap"><strong>Glossy &amp; Glam</strong><span>Luxury accessories teardown</span></div></div></div></div></div>
+        <div class="hc-card" style="--ar:720 / 900"><div class="hc-swing"><div class="hc-face"><div class="hc-media"><video muted loop playsinline preload="metadata" poster="concept-example-poster.jpg" aria-label="pupsandsuchtreats concept content video"><source src="concept-example.mp4" type="video/mp4"></video><div class="hc-shade"></div><div class="hc-cap"><strong>pupsandsuchtreats</strong><span>Pet products teardown</span></div></div></div></div></div>
+        <div class="hc-card" style="--ar:475 / 523"><div class="hc-swing"><div class="hc-face"><div class="hc-media"><img src="hang-threads-ep1.jpg" alt="Threads post: Episode 1 of sharing how a product can build a content world" draggable="false" loading="lazy"><div class="hc-shade"></div><div class="hc-cap"><strong>Episode 1</strong><span>How one product builds a content world</span></div></div></div></div></div>
+        <div class="hc-card" style="--ar:722 / 1002"><div class="hc-swing"><div class="hc-face"><div class="hc-media"><img src="hang-pinterest-stats.jpg" alt="Threads posts from the Your Pinterest Sister series with view counts" draggable="false" loading="lazy"><div class="hc-shade"></div><div class="hc-cap"><strong>Your Pinterest Sister</strong><span>Threads series posts</span></div></div></div></div></div>
+        <div class="hc-card" style="--ar:612 / 760"><div class="hc-swing"><div class="hc-face"><div class="hc-media"><img src="hang-matcha.jpg" alt="A hand holding a cup of matcha latte from above" draggable="false" loading="lazy"><div class="hc-shade"></div><div class="hc-cap"><strong>Matcha morning</strong><span>A slow, cosy mood</span></div></div></div></div></div>
+        </div>
+      </div>
+      <div class="hc-bar">
+        <p class="hc-note">drag, swipe or use the arrow keys</p>
+        <div class="hc-controls">
+          <button type="button" class="desk-btn" id="hc-prev" aria-label="Previous cards">&larr; Prev</button>
+          <button type="button" class="desk-btn" id="hc-next" aria-label="Next cards">Next &rarr;</button>
+        </div>
+      </div>
+    </div>
+
 
     <article class="concept-card concept-card--feature" id="threads-series">
       <div class="concept-head">
@@ -705,7 +741,8 @@
           <p class="concept-text">One repeatable series, one clear promise per post, and a path from the post to the product. It&rsquo;s the same series thinking I build into launch campaigns for F&amp;B and lifestyle brands.</p>
         </div>
         <div class="case-cta">
-          <a class="case-btn" href="https://www.threads.com/@annplates" target="_blank" rel="noopener">&rarr; See the series on Threads</a>
+          <span class="case-cta-note">Want your Pinterest run for you, month after month?</span>
+          <a class="case-btn" href="welcome-pinterest-management.html">Book Simplify Pinterest Management &middot; $750/mo &rarr;</a>
         </div>
       </div>
       <div class="ts-gallery">
@@ -776,8 +813,8 @@
           <p class="concept-text">This is the discovery thinking behind every Content &amp; Discovery Audit: what people are already searching for, which pins earn the click, and which page on your website they should land on.</p>
         </div>
         <div class="case-cta">
-          <a class="case-btn" href="hello.html#audit">&rarr; Start with a $297 Audit</a>
-          <span class="case-cta-note">4-channel review, 30-day action board and a Loom walkthrough</span>
+          <span class="case-cta-note">Want a Pinterest account built to be found?</span>
+          <a class="case-btn" href="welcome-coded-pinterest.html">Book Simplify Coded Pinterest &middot; $400 &rarr;</a>
         </div>
       </div>
     </article>
@@ -822,7 +859,8 @@
           <p class="concept-text">A brand-new account, a clear search-first strategy and 21 days. It&rsquo;s the same approach I map out for every Launch Campaign Edit and Blueprint.</p>
         </div>
         <div class="case-cta">
-          <a class="case-btn" href="https://www.threads.com/@annplates" target="_blank" rel="noopener">&rarr; See the build on Threads</a>
+          <span class="case-cta-note">Want your Pinterest run for you, month after month?</span>
+          <a class="case-btn" href="welcome-pinterest-management.html">Book Simplify Pinterest Management &middot; $750/mo &rarr;</a>
         </div>
       </div>
       <div class="sw-gallery" style="margin-top:30px;">
@@ -862,28 +900,18 @@
           </div>
           <div class="concept-point">
             <span class="concept-label">How it sells the work</span>
-            <p class="concept-text">Episode 1 is a jewelry example, but the same teardown works for any boutique F&amp;B or lifestyle product. It&rsquo;s the format behind my $1,197 Brand World &amp; Content Ecosystem Blueprint.</p>
+            <p class="concept-text">Episode 1 is a jewelry example, but the same teardown works for any boutique F&amp;B or lifestyle product. It&rsquo;s the format behind my $1,297 Brand World &amp; Content Ecosystem Blueprint.</p>
           </div>
           <div class="case-cta">
-            <a class="case-btn" href="hello.html">&rarr; See the ways to work together</a>
-            <span class="case-cta-note">$297 Audit &middot; $597 Launch Edit (or $797 Extended) &middot; $1,197 Blueprint</span>
-          </div>
+          <span class="case-cta-note">Want a whole brand world built around your product?</span>
+          <a class="case-btn" href="welcome-campaign-blueprint.html">Book the $1,297 Brand World Blueprint &rarr;</a>
+        </div>
         </div>
         <figure class="concept-figure">
           <a href="threads-if-i-were-marketing.jpg" target="_blank" rel="noopener"><img src="threads-if-i-were-marketing.jpg" alt="Threads post: Episode 1 of If I Were Marketing, for small handmade jewelry brands" width="1000" height="1079" loading="lazy"></a>
           <a href="threads-ep1-discovery-system.jpg" target="_blank" rel="noopener"><img src="threads-ep1-discovery-system.jpg" alt="Threads post: Episode 1, how to improve your product discovery system so people can buy, for small handmade jewelry brands, with carousel slides on product story, styling, gift content and buying guides" width="958" height="675" loading="lazy"></a>
           <figcaption>Episode 1 on Threads, two posts &middot; tap one to open it bigger</figcaption>
         </figure>
-      </div>
-      <div class="le-ep" id="bakery-edition" style="margin-top:30px; padding-bottom:0;">
-        <div>
-          <span class="sw-blocklabel">Bakery Shop Editions &middot; Episode 1</span>
-          <p class="le-title">Great bakes, slow orders?</p>
-          <p class="concept-text"><strong>The question:</strong> If your bake box tastes incredible, why are you still scrambling for orders on Thursday?</p>
-          <p class="concept-text"><strong>What it tackles:</strong> Why your weekend bake box isn&rsquo;t selling out before Tuesday, and the three-part story that fixes it.</p>
-          <a class="le-link" href="https://www.threads.com/share/BAAtqC5qIS" target="_blank" rel="noopener">Read the full post on Threads &#8599;</a>
-        </div>
-        <video src="marketing-bakebox.mp4" poster="marketing-bakebox-poster.jpg" controls autoplay muted loop playsinline preload="metadata" aria-label="Bake box concept video for If I Were Marketing, Bakery Shop Editions" style="display:block; width:100%; max-width:320px; height:auto; aspect-ratio:9/16; justify-self:center;"></video>
       </div>
     </article>
 
@@ -921,8 +949,8 @@
           <p class="concept-text">The product comes second and the feeling comes first. A board built around a feeling is easier for the right person to find, save and come back to.</p>
         </div>
         <div class="case-cta">
-          <a class="case-btn" href="mailto:sociallyintroverts@outlook.com?subject=Looking%20at%20my%20product">&rarr; Email me about your product</a>
-          <span class="case-cta-note">tell me what you sell and I&rsquo;ll tell you what mood I&rsquo;d build</span>
+          <span class="case-cta-note">Want me to map your next product launch?</span>
+          <a class="case-btn" href="welcome-launch-campaign-edit.html">Book the $897 Launch Campaign Edit &rarr;</a>
         </div>
       </div>
     </article>
@@ -956,9 +984,9 @@
             <p class="concept-text">The thinking behind every Content &amp; Discovery Audit and Launch Campaign Edit: what the buyer actually feels, what&rsquo;s being overlooked, and the content world I&rsquo;d build around your product.</p>
           </div>
           <div class="case-cta">
-            <a class="case-btn" href="mailto:sociallyintroverts@outlook.com?subject=Looking%20at%20my%20product">&rarr; Email me about your product</a>
-            <span class="case-cta-note">tell me what you sell and I&rsquo;ll tell you what I&rsquo;d notice</span>
-          </div>
+          <span class="case-cta-note">Want a teardown of your own product?</span>
+          <a class="case-btn" href="welcome-audit.html">Book the $397 Content &amp; Discovery Audit &rarr;</a>
+        </div>
         </div>
         <div class="case-mosaic">
           <div class="case-grid">
@@ -1204,9 +1232,9 @@
 
     <div class="concept-closing">
       <p class="concept-closing-title">Want a teardown of your product?</p>
-      <p class="concept-closing-body">Every teardown above follows the same path my paid work does. Start with a $297 Content &amp; Discovery Audit, or follow along while I share the process here:</p>
+      <p class="concept-closing-body">Every teardown above follows the same path my paid work does. Start with a $397 Content &amp; Discovery Audit, or follow along while I share the process here:</p>
       <div class="sneak-links" style="margin-top:16px;">
-        <a href="hello.html#audit">Start with a $297 Audit &rarr;</a>
+        <a href="welcome-audit.html">Start with a $397 Audit &rarr;</a>
         <a href="https://www.instagram.com/sociallyintrovertstudio/" target="_blank" rel="noopener">Instagram &#8599;</a>
         <a href="https://www.threads.com/@annplates" target="_blank" rel="noopener">Threads &#8599;</a>
       </div>
