@@ -169,6 +169,14 @@ footer{padding:80px clamp(18px,3.5vw,44px) 10px;color:var(--muted);font-size:13p
 .about-grid{display:grid;grid-template-columns:1fr 340px;gap:40px;align-items:center}.about-grid .lead{margin-bottom:0}@media(max-width:760px){.about-grid{grid-template-columns:1fr}}
 .flinks{display:flex;flex-wrap:wrap;gap:6px 22px;margin:18px 0 6px;font-size:14px;font-weight:500}.flinks a{color:var(--burg);text-decoration:none}.flinks a:hover{text-decoration:underline}.flinks .hl{font-weight:700;text-decoration:underline}
 .ways-more{margin-top:18px}.ways-more a{color:var(--burg);font-weight:700}
+.path>*{min-width:0}.path .card{display:block}.eyebrow2{font:500 10px var(--ff-m);letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin-bottom:6px}
+.path{display:grid;grid-template-columns:1fr auto 1.35fr;gap:18px;align-items:stretch}.path-arrow{align-self:center;font:400 42px var(--ff-d);color:var(--burg)}
+.step .price,.feat .price{font:400 44px/1 var(--ff-d);margin:4px 0 10px}.feat .price small{font:500 12px 'DM Sans',sans-serif;opacity:.8;margin-left:6px}
+.dots2{list-style:none;margin:10px 0 4px;display:grid;gap:6px}.dots2 li{padding-left:18px;position:relative}.dots2 li::before{content:"✦";position:absolute;left:0;font-size:11px;top:3px}.dots2 b{display:block}
+.side{margin-top:34px}.side-h{font-size:15px;color:var(--muted);margin-bottom:12px}.side-h b{color:var(--burg);font:400 22px var(--ff-d);text-transform:uppercase;letter-spacing:.02em;margin-right:6px}
+.side-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.side-i{display:flex;flex-direction:column;gap:4px;border-radius:16px;padding:14px 16px;text-decoration:none;color:var(--ink);font-size:13.5px;border:1.5px solid var(--line);transition:.15s}.side-i:hover{transform:translateY(-2px)}
+.side-i span{font:400 20px/1.1 var(--ff-d);text-transform:uppercase}.side-i b{font-size:15px}.side-i em{font-style:normal;color:var(--muted)}.side-i u{margin-top:auto;padding-top:6px;color:var(--burg);font-weight:700}
+@media(max-width:860px){.path{grid-template-columns:1fr}.path-arrow{transform:rotate(90deg);justify-self:center}.side-grid{grid-template-columns:1fr}}
 </style></head>
 <script>document.documentElement.className="js"</script><body><div class="frame"><div class="page">
 <div class="meta"><span>Socially Introverts · Command centre</span><span>Marketing strategy &amp; creative direction</span><span id="today">2027 planning</span></div>
@@ -182,21 +190,26 @@ footer{padding:80px clamp(18px,3.5vw,44px) 10px;color:var(--muted);font-size:13p
 <div class="panel" id="panel" aria-live="polite"><div class="pbar"><i></i><i></i><i></i><b id="pfile">room.html</b></div><div class="pbody" id="pbody"></div></div>
 </header>
 
-<section class="sec" id="s-ladder"><div class="shead"><span class="br">(01)</span><h2>Ways in, <em>from light to deep</em></h2></div>
-<p class="lead">One problem, a calm launch, and a few levels of support. Start with the free mini, then go as deep as the business needs.</p>
-<div class="grid g4">
-<div class="card t-c"><h3>Free mini</h3><div class="price">$0</div><p>A little personalised campaign direction: one concept with content ideas tailored to the brand. Four slides, no pressure.</p><p><b>Keyword:</b> DM MINI</p><p><a class="cta" href="free-campaign.html" style="margin-top:12px">Request my free mini →</a></p></div>
-<div class="card t-b"><h3>Content &amp; Discovery Audit</h3><div class="price">$397</div><p>A teardown of what the buyer actually feels, what’s being overlooked, and the content world I’d build around your product.</p><p><a class="cta" href="welcome-audit.html" style="margin-top:12px">See the audit →</a></p></div>
-<div class="card t-s"><h3>Launch Campaign Edit</h3><div class="price">$897</div><p>Map your next product launch: campaign concept, messaging, creative direction, a pre-launch and launch content plan, and a timeline.</p><p><a class="cta" href="welcome-launch-campaign-edit.html" style="margin-top:12px">See the Launch Edit →</a></p></div>
-<div class="card t-r"><h3>Brand World Blueprint</h3><div class="price">$1,297</div><p>The Brand World &amp; Content Ecosystem Blueprint: a whole brand world built around your product.</p><p><a class="cta" href="welcome-campaign-blueprint.html" style="margin-top:12px;background:#FFF9ED;color:#8E2528">See the Blueprint →</a></p></div>
-</div><p class="ways-more">Not sure which one fits? <a href="hello.html">See every way to work together →</a></p></section>
+<section class="sec" id="s-ladder"><div class="shead"><span class="br">(01)</span><h2>Your next step, <em>small on purpose</em></h2></div>
+<p class="lead">Start with the free mini. If you like the direction, the $97 Custom Canva Launch Pack turns it into ready-to-post visuals made for your business. Bigger projects are there when you need them.</p>
+<div class="path">
+<div class="card t-c step"><p class="eyebrow2">Step 1 · Free</p><h3>Free mini</h3><div class="price">$0</div><p>A little personalised campaign direction: one concept with content ideas tailored to your brand. Four slides, no pressure.</p><p><a class="cta" href="free-campaign.html" style="margin-top:12px">Request my free mini →</a></p></div>
+<div class="path-arrow" aria-hidden="true">→</div>
+<div class="card t-r feat"><p class="eyebrow2">Step 2 · Fast action</p><h3>Custom Canva Launch Pack</h3><div class="price">$97 <small>one-time · 7 business days · paid in full</small></div><p>Canva templates built around your business, plus a mini command centre dashboard shaped by your goals and personality, so you can start posting without staring at a blank page.</p><ul class="dots2"><li><b>8 editable Canva templates</b> custom-built around your business</li><li><b>Custom mini command centre dashboard</b> based on your goals and personality</li><li><b>14-day sequence cheat sheet</b> what to post and in what order</li><li><b>100% credit</b> toward a Launch Campaign Edit within 14 days</li></ul><p><a class="cta" href="welcome-canva-launch-pack.html" style="margin-top:12px;background:#FFF9ED;color:#8E2528">Get my Canva pack →</a></p></div>
+</div>
+<div class="side"><p class="side-h"><b>Side dishes</b> · when you’re ready for more</p><div class="side-grid">
+<a class="side-i t-b" href="welcome-audit.html"><span>Content &amp; Discovery Audit</span><b>$397</b><em>Find the top 3 leaks between your posts and your orders.</em><u>See the audit →</u></a>
+<a class="side-i t-s" href="welcome-launch-campaign-edit.html"><span>Launch Campaign Edit</span><b>$897</b><em>Campaign concept, messaging, content plan and timeline for your next launch.</em><u>See the Launch Edit →</u></a>
+<a class="side-i t-c" href="welcome-campaign-blueprint.html"><span>Brand World Blueprint</span><b>$1,297</b><em>Complete creative direction and a repeatable discovery system.</em><u>See the Blueprint →</u></a>
+</div></div>
+<p class="ways-more">Not sure which one fits? <a href="hello.html">See every way to work together →</a></p></section>
 
 <section class="sec" id="s-mini"><div class="shead"><span class="br">(02)</span><h2>The free mini, <em>step by step</em></h2></div>
 <p class="lead">A free four-slide campaign direction made for your brand. It shows what your launch could feel like, so you can say yes with confidence. Tap through a real example: the heritage noodle &amp; broth house.</p>
 <div class="grid g3" style="align-items:start"><div>
 <div class="steps" id="steps"></div></div>
 <div><div class="tabs" id="mtabs"></div><div class="slide" id="mslide"></div>
-<div class="kw"><a class="cta" href="free-campaign.html">Request my free mini →</a></div></div></div></section>
+<div class="kw"><a class="cta" href="free-campaign.html">Request my free mini →</a> <a href="welcome-canva-launch-pack.html" style="margin-left:14px;color:var(--burg);font-weight:700">Or start with the $97 Canva pack →</a></div></div></div></section>
 
 <section class="sec" id="s-calendar"><div class="shead"><span class="br">(03)</span><h2>2027 clock, <em>start early</em></h2></div>
 <p class="lead">Seasonal campaigns have real deadlines. Batch shoots happen 4–6 weeks ahead, so the best time to start is before it feels urgent. Ramadan and Eid dates depend on moon sighting.</p>
@@ -325,7 +338,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.get
 var st=document.getElementById('stage');
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches){st.addEventListener('mousemove',function(e){var b=st.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;hs.style.transform='rotateX('+(-y*5)+'deg) rotateY('+(x*7)+'deg)'});st.addEventListener('mouseleave',function(){hs.style.transform=''})}
 show('kitchen',false);
-var ST=[['1','Request.','Tell me about your brand and what you’re launching in a short form. No calls, no pressure.'],['2','I look closely.','I study what’s really there: your product, your story and your posts. Nothing invented.'],['3','I build your four slides.','One campaign angle and three content ideas, made for your brand.'],['4','You receive it.','Your mini arrives within 3–5 business days, ready to read at your own pace.'],['5','Decide what’s next.','Love the direction? The Launch Campaign Edit adds the full sequence and content calendar.']];
+var ST=[['1','Request.','Tell me about your brand and what you’re launching in a short form. No calls, no pressure.'],['2','I look closely.','I study what’s really there: your product, your story and your posts. Nothing invented.'],['3','I build your four slides.','One campaign angle and three content ideas, made for your brand.'],['4','You receive it.','Your mini arrives within 3–5 business days, ready to read at your own pace.'],['5','Decide what’s next.','Love the direction? The $97 Custom Canva Launch Pack turns it into templates you can post this week.']];
 document.getElementById('steps').innerHTML=ST.map(function(s){return'<div class="step"><b>'+s[0]+'</b><p><strong>'+s[1]+'</strong> '+s[2]+'</p></div>'}).join('');
 var SL=[['Cover','var(--burg)','var(--ivory)','Origin Bowl · opening soon','A slow broth is coming to the neighbourhood','<p>Your New Favourite Noodle House</p>'],['What I noticed','var(--blush)','var(--ink)','Slide 2','Beautiful bowls, a broth with a real story','<p>People remember where a broth comes from before they remember the price. Show the making before opening day.</p>','table'],['The campaign angle','var(--sage)','var(--ink)','Slide 3','Introduce the broth as the heart of the house','<p>“Every bowl starts with the broth. Come and taste where it began.”</p>'],['Content ideas','var(--cream)','var(--ink)','Slide 4 · three content ideas','Three content ideas','<ul><li>A 3-part vertical video: spices toasted, broth simmering, bowl assembled</li><li>A “First Table” tasting flight guests can vote on</li><li>A story card on the region and the ingredient behind the signature broth</li></ul><p><b>Let’s bring the launch together.</b></p>']];
 var mt=document.getElementById('mtabs'),ms=document.getElementById('mslide');
