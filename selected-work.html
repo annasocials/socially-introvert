@@ -551,6 +551,19 @@
   }
 </style>
 <style id="mobile-head-fix">
+  /* Mobile only: teardown cards collapse into an accordion */
+  .concept-head .cc-chev{ display:none; }
+  @media (max-width:860px){
+    .concept-list .concept-head{ cursor:pointer; position:relative; padding-right:44px; margin-bottom:0; -webkit-tap-highlight-color:transparent; }
+    .concept-list .concept-head:focus-visible{ outline:2px solid var(--maroon); outline-offset:4px; border-radius:12px; }
+    .concept-list .concept-card.is-open .concept-head{ margin-bottom:22px; }
+    .concept-list .concept-head .cc-chev{ display:block; position:absolute; right:0; top:6px; width:30px; height:30px; border:1.5px solid var(--ink); border-radius:50%; background:#fff; transition:transform .25s; }
+    .concept-list .concept-head .cc-chev::before{ content:""; position:absolute; left:9px; top:8px; width:8px; height:8px; border-right:2px solid var(--ink); border-bottom:2px solid var(--ink); transform:rotate(45deg); }
+    .concept-list .concept-card.is-open .cc-chev{ transform:rotate(180deg); }
+    .concept-list .concept-card:not(.is-open) .concept-body{ display:none; }
+    .concept-list{ gap:18px; margin-bottom:48px; }
+    .concept-list .concept-card:not(.is-open){ padding-top:20px; padding-bottom:20px; }
+  }
   .concept-head > div{ min-width:0; max-width:100%; }
   .concept-title{ overflow-wrap:anywhere; }
   .concept-eyebrow{ max-width:100%; }
@@ -1434,6 +1447,49 @@
   }
   var rt; window.addEventListener('resize',function(){ clearTimeout(rt); rt=setTimeout(function(){ measure(); render(); },120); });
   measure(); render();
+})();
+</script>
+<script>
+(function(){
+  var mq=window.matchMedia('(max-width:860px)');
+  var cards=[].slice.call(document.querySelectorAll('.concept-list .concept-card'));
+  if(!cards.length) return;
+  function set(c,open){
+    c.classList.toggle('is-open',open);
+    var h=c.querySelector('.concept-head'); if(h) h.setAttribute('aria-expanded',open?'true':'false');
+  }
+  cards.forEach(function(c,i){
+    var h=c.querySelector('.concept-head'), b=c.querySelector('.concept-body'); if(!h||!b) return;
+    b.id='concept-body-'+(i+1);
+    h.setAttribute('aria-controls',b.id);
+    var ch=document.createElement('span'); ch.className='cc-chev'; ch.setAttribute('aria-hidden','true'); h.appendChild(ch);
+    function toggle(){
+      if(!mq.matches) return;
+      var open=!c.classList.contains('is-open');
+      cards.forEach(function(o){ set(o,false); });
+      set(c,open);
+      if(open) setTimeout(function(){ c.scrollIntoView({block:'start',behavior:'smooth'}); },30);
+    }
+    h.addEventListener('click',toggle);
+    h.addEventListener('keydown',function(e){ if(mq.matches&&(e.key==='Enter'||e.key===' ')){ e.preventDefault(); toggle(); } });
+  });
+  function apply(){
+    cards.forEach(function(c){
+      var h=c.querySelector('.concept-head'); if(!h) return;
+      if(mq.matches){ h.setAttribute('role','button'); h.setAttribute('tabindex','0'); set(c,false); }
+      else { h.removeAttribute('role'); h.removeAttribute('tabindex'); h.removeAttribute('aria-expanded'); c.classList.remove('is-open'); }
+    });
+    openFromHash();
+  }
+  function openFromHash(){
+    if(!mq.matches) return;
+    var id=(location.hash||'').slice(1), c=id&&document.getElementById(id);
+    if(c&&cards.indexOf(c)>-1){ cards.forEach(function(o){ set(o,false); }); set(c,true); setTimeout(function(){ c.scrollIntoView({block:'start'}); },30); }
+  }
+  window.addEventListener('hashchange',openFromHash);
+  document.querySelectorAll('a[href^="#concept-"]').forEach(function(a){ a.addEventListener('click',function(){ setTimeout(openFromHash,0); }); });
+  if(mq.addEventListener) mq.addEventListener('change',apply); else mq.addListener(apply);
+  apply();
 })();
 </script>
 </body>
