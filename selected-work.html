@@ -561,6 +561,7 @@
   .cf-hint{ font-size:14px; color:var(--soft,#6b4a4e); margin:0 16px; }
   .cf-stage{ position:relative; height:clamp(330px,52vw,470px); perspective:1400px; margin-top:18px; touch-action:pan-y; cursor:grab; user-select:none; -webkit-user-select:none; }
   .cf-card{ position:absolute; left:50%; top:10px; width:var(--cw,300px); height:var(--ch,420px); margin-left:calc(var(--cw,300px) / -2); border:2.5px solid var(--ink); border-radius:22px; overflow:hidden; background:#fff; box-shadow:8px 8px 0 var(--ink); padding:0; cursor:pointer; transition:transform .6s cubic-bezier(.22,.8,.24,1),opacity .6s,filter .6s; will-change:transform; }
+  .cf-card.wide{ width:calc(var(--cw,300px) * 1.7); height:calc(var(--cw,300px) * .956); margin-left:calc(var(--cw,300px) * -.85); top:calc(10px + (var(--ch,420px) - var(--cw,300px) * .956) / 2); background:#FFF6EA; }
   .cf-card img,.cf-card video{ width:100%; height:100%; object-fit:cover; display:block; pointer-events:none; -webkit-user-drag:none; }
   .cf-card.is-c:hover{ transform:translateX(0) translateZ(30px) scale(1.03) !important; }
   .cf-card:focus-visible{ outline:3px solid var(--maroon); outline-offset:4px; }
@@ -1567,13 +1568,13 @@
    {img:'sw-car-mood-burnout.jpg',t:'Moodboard: creative burnout',d:'A Pinterest moodboard for the days when making things feels heavy.',h:'#pinterest-moodboards',alt:'Creative burnout moodboard'},
    {img:'sw-car-mood-lovebirds.jpg',t:'Moodboard: February for the lovebirds',d:'A soft, romantic board built to be saved and shared.',h:'#pinterest-moodboards',alt:'February for the lovebirds moodboard'},
    {img:'sw-car-mood-softgirl.jpg',t:'Moodboard: soft girl therapy',d:'A gentle reset board in blush pinks, made for slow days.',h:'#pinterest-moodboards',alt:'Soft girl therapy moodboard'},
-   {img:'calm-launches-house-poster.jpg',vid:'calm-launches-house.mp4',t:'Calm Launches',d:'A little marketing house for food and beverage brands. Step inside and try a free mini campaign.',h:'#calm-launches',alt:'Calm Launches marketing house'}];
+   {img:'calm-launches-house-poster.jpg',vid:'calm-launches-house.mp4',wide:true,t:'Calm Launches',d:'A little marketing house for food and beverage brands. Step inside and try a free mini campaign.',h:'#calm-launches',alt:'Calm Launches marketing house'}];
   var root=document.getElementById('work-carousel'); if(!root) return;
   var st=document.getElementById('cf-stage'),dotsEl=document.getElementById('cf-dots');
   var T=document.getElementById('cf-title'),D=document.getElementById('cf-desc'),G=document.getElementById('cf-go');
   var inView=true,n=data.length,cur=0,timer=null,reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   var cards=data.map(function(x,i){
-    var b=document.createElement('button');b.type='button';b.className='cf-card';b.setAttribute('aria-label',x.t);
+    var b=document.createElement('button');b.type='button';b.className='cf-card'+(x.wide?' wide':'');b.setAttribute('aria-label',x.t);
     var im;
     if(x.vid){ im=document.createElement('video'); im.muted=true; im.defaultMuted=true; im.loop=true; im.playsInline=true; im.setAttribute('playsinline',''); im.preload='metadata'; im.poster=x.img; im.setAttribute('aria-label',x.alt); var so=document.createElement('source'); so.src=x.vid+'#t=0.1'; so.type='video/mp4'; im.appendChild(so); }
     else { im=new Image(); im.src=x.img; im.alt=x.alt; im.loading='lazy'; im.draggable=false; }
