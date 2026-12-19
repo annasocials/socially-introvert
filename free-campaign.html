@@ -350,7 +350,7 @@
   <!-- LAUNCH EDIT -->
   <section class="wrap">
     <div class="card card--maroon">
-      <span class="le-price" id="le-tag">Paid service &middot; $950 &middot; 20% off in December</span>
+      <span class="le-price" id="le-tag">Paid service &middot; $950</span>
       <h2 class="sec-title" style="color:var(--cream);">Have a bigger launch in mind? Meet The Launch Edit.</h2>
       <p class="body-lg">The complimentary Mini Campaign Direction gives you an initial idea. The Launch Edit takes that idea further and develops it into a complete strategic campaign.</p>
       <ul class="le-list">
@@ -363,10 +363,9 @@
       </ul>
       <p class="body-lg" style="margin-top:22px;">For founders who want to bring their next launch together with a clear strategy and creative direction.</p>
       <div class="le-offer">
-        <div class="le-pricebox"><span class="le-was" data-dec>$950</span><span class="le-now" id="le-now">$760</span><span class="le-off" data-dec>20% off &middot; December only</span></div>
+        <div class="le-pricebox"><span class="le-now" id="le-now">$950</span></div>
         <a class="btn" href="welcome-launch-campaign-edit.html">See The Launch Edit</a>
       </div>
-      <p class="le-sub" data-dec>The December price applies to bookings made in December.</p>
       <p class="le-fine">Project-based service. Scope and deliverables are agreed before booking.</p>
     </div>
   </section>
@@ -406,14 +405,5 @@
   <a href="https://www.threads.com/@annplates" target="_blank" rel="noopener">Threads</a>
 </footer>
 
-<script>
-/* December offer: switches itself back to the regular $950 price from 1 Jan 2027 (visitor's local time). */
-(function(){
-  if (new Date() < new Date(2027,0,1)) return;
-  document.querySelectorAll('[data-dec]').forEach(function(el){ el.style.display='none'; });
-  var n=document.getElementById('le-now'); if(n) n.textContent='$950';
-  var t=document.getElementById('le-tag'); if(t) t.innerHTML='Paid service &middot; $950';
-})();
-</script>
 </body>
 </html>
